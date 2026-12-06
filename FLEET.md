@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 125 repos, 43 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-05.
+Auto-generated daily — 126 repos, 44 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-06.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -50,7 +50,7 @@ Auto-generated daily — 125 repos, 43 Gemini maturation passes, 16 Groq advance
 | [interoperability-and-compatibility-across-llm-providers-and-apis-2026-08-11](https://github.com/sathiya-22/interoperability-and-compatibility-across-llm-providers-and-apis-2026-08-11) | 2026-08-11 | 0 | 1 | 0 | 2026-12-03 | 💤 dormant |
 | [lack-of-tools-for-human-reviewed-ai-written-code-2026-08-12](https://github.com/sathiya-22/lack-of-tools-for-human-reviewed-ai-written-code-2026-08-12) | 2026-08-12 | 0 | 1 | 0 | 2026-12-04 | 💤 dormant |
 | [lack-of-reliable-ai-agent-safety-and-security-tooling-2026-08-13](https://github.com/sathiya-22/lack-of-reliable-ai-agent-safety-and-security-tooling-2026-08-13) | 2026-08-13 | 0 | 1 | 0 | 2026-12-05 | 💤 dormant |
-| [difficulty-in-evaluating-and-securing-ai-agents-2026-08-14](https://github.com/sathiya-22/difficulty-in-evaluating-and-securing-ai-agents-2026-08-14) | 2026-08-14 | 0 | 0 | 0 | — | 💤 dormant |
+| [difficulty-in-evaluating-and-securing-ai-agents-2026-08-14](https://github.com/sathiya-22/difficulty-in-evaluating-and-securing-ai-agents-2026-08-14) | 2026-08-14 | 0 | 1 | 0 | 2026-12-06 | 💤 dormant |
 | [frustration-with-ai-agent-development-complexity-2026-08-15](https://github.com/sathiya-22/frustration-with-ai-agent-development-complexity-2026-08-15) | 2026-08-15 | 0 | 0 | 0 | — | 💤 dormant |
 | [lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16](https://github.com/sathiya-22/lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16) | 2026-08-16 | 0 | 0 | 0 | — | 💤 dormant |
 | [challenges-with-agent-memory-storage-configuration-2026-08-17](https://github.com/sathiya-22/challenges-with-agent-memory-storage-configuration-2026-08-17) | 2026-08-17 | 0 | 0 | 0 | — | 💤 dormant |
@@ -127,7 +127,8 @@ Auto-generated daily — 125 repos, 43 Gemini maturation passes, 16 Groq advance
 | [lack-of-native-mcp-code-execution-support-2026-11-02](https://github.com/sathiya-22/lack-of-native-mcp-code-execution-support-2026-11-02) | 2026-11-02 | 0 | 0 | 0 | — | 💤 dormant |
 | [loss-of-streamed-state-on-run-cancellation-2026-11-03](https://github.com/sathiya-22/loss-of-streamed-state-on-run-cancellation-2026-11-03) | 2026-11-03 | 0 | 0 | 0 | — | 💤 dormant |
 | [agent-runtime-environment-setup-issues-2026-11-04](https://github.com/sathiya-22/agent-runtime-environment-setup-issues-2026-11-04) | 2026-11-04 | 0 | 0 | 0 | — | 💤 dormant |
-| [agentic-system-security-and-fraud-prevention-2026-11-05](https://github.com/sathiya-22/agentic-system-security-and-fraud-prevention-2026-11-05) | 2026-11-05 | 0 | 0 | 0 | — | 🟢 active |
+| [agentic-system-security-and-fraud-prevention-2026-11-05](https://github.com/sathiya-22/agentic-system-security-and-fraud-prevention-2026-11-05) | 2026-11-05 | 0 | 0 | 0 | — | 💤 dormant |
 | [missing-native-support-for-programmatic-tool-calling-2026-12-03](https://github.com/sathiya-22/missing-native-support-for-programmatic-tool-calling-2026-12-03) | 2026-12-03 | 0 | 0 | 0 | — | 🟢 active |
 | [openai-batch-api-not-supported-by-runnables-2026-12-04](https://github.com/sathiya-22/openai-batch-api-not-supported-by-runnables-2026-12-04) | 2026-12-04 | 0 | 0 | 0 | — | 🟢 active |
 | [missing-native-mcp-code-execution-2026-12-05](https://github.com/sathiya-22/missing-native-mcp-code-execution-2026-12-05) | 2026-12-05 | 0 | 0 | 0 | — | 🟢 active |
+| [missing-support-for-python-3-14-2026-12-06](https://github.com/sathiya-22/missing-support-for-python-3-14-2026-12-06) | 2026-12-06 | 0 | 0 | 0 | — | 🟢 active |
