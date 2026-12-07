@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 126 repos, 44 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-06.
+Auto-generated daily — 127 repos, 45 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-07.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -51,7 +51,7 @@ Auto-generated daily — 126 repos, 44 Gemini maturation passes, 16 Groq advance
 | [lack-of-tools-for-human-reviewed-ai-written-code-2026-08-12](https://github.com/sathiya-22/lack-of-tools-for-human-reviewed-ai-written-code-2026-08-12) | 2026-08-12 | 0 | 1 | 0 | 2026-12-04 | 💤 dormant |
 | [lack-of-reliable-ai-agent-safety-and-security-tooling-2026-08-13](https://github.com/sathiya-22/lack-of-reliable-ai-agent-safety-and-security-tooling-2026-08-13) | 2026-08-13 | 0 | 1 | 0 | 2026-12-05 | 💤 dormant |
 | [difficulty-in-evaluating-and-securing-ai-agents-2026-08-14](https://github.com/sathiya-22/difficulty-in-evaluating-and-securing-ai-agents-2026-08-14) | 2026-08-14 | 0 | 1 | 0 | 2026-12-06 | 💤 dormant |
-| [frustration-with-ai-agent-development-complexity-2026-08-15](https://github.com/sathiya-22/frustration-with-ai-agent-development-complexity-2026-08-15) | 2026-08-15 | 0 | 0 | 0 | — | 💤 dormant |
+| [frustration-with-ai-agent-development-complexity-2026-08-15](https://github.com/sathiya-22/frustration-with-ai-agent-development-complexity-2026-08-15) | 2026-08-15 | 0 | 1 | 0 | 2026-12-07 | 💤 dormant |
 | [lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16](https://github.com/sathiya-22/lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16) | 2026-08-16 | 0 | 0 | 0 | — | 💤 dormant |
 | [challenges-with-agent-memory-storage-configuration-2026-08-17](https://github.com/sathiya-22/challenges-with-agent-memory-storage-configuration-2026-08-17) | 2026-08-17 | 0 | 0 | 0 | — | 💤 dormant |
 | [ensuring-safety-and-security-of-ai-agents-2026-08-18](https://github.com/sathiya-22/ensuring-safety-and-security-of-ai-agents-2026-08-18) | 2026-08-18 | 0 | 0 | 0 | — | 💤 dormant |
@@ -132,3 +132,4 @@ Auto-generated daily — 126 repos, 44 Gemini maturation passes, 16 Groq advance
 | [openai-batch-api-not-supported-by-runnables-2026-12-04](https://github.com/sathiya-22/openai-batch-api-not-supported-by-runnables-2026-12-04) | 2026-12-04 | 0 | 0 | 0 | — | 🟢 active |
 | [missing-native-mcp-code-execution-2026-12-05](https://github.com/sathiya-22/missing-native-mcp-code-execution-2026-12-05) | 2026-12-05 | 0 | 0 | 0 | — | 🟢 active |
 | [missing-support-for-python-3-14-2026-12-06](https://github.com/sathiya-22/missing-support-for-python-3-14-2026-12-06) | 2026-12-06 | 0 | 0 | 0 | — | 🟢 active |
+| [agent-memory-architecture-flaws-2026-12-07](https://github.com/sathiya-22/agent-memory-architecture-flaws-2026-12-07) | 2026-12-07 | 0 | 0 | 0 | — | 🟢 active |
