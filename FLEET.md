@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 129 repos, 47 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-09.
+Auto-generated daily — 130 repos, 48 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-10.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -16,7 +16,7 @@ Auto-generated daily — 129 repos, 47 Gemini maturation passes, 16 Groq advance
 | [need-for-better-ai-agent-orchestration-and-management-2026-07-11](https://github.com/sathiya-22/need-for-better-ai-agent-orchestration-and-management-2026-07-11) | 2026-07-11 | 0 | 1 | 1 | 2026-07-20 | 💤 dormant |
 | [llm-over-recommendation-and-alienation-2026-07-12](https://github.com/sathiya-22/llm-over-recommendation-and-alienation-2026-07-12) | 2026-07-12 | 0 | 1 | 1 | 2026-07-21 | 💤 dormant |
 | [unpredictable-and-rising-llm-operational-costs-2026-07-13](https://github.com/sathiya-22/unpredictable-and-rising-llm-operational-costs-2026-07-13) | 2026-07-13 | 0 | 1 | 1 | 2026-07-21 | 💤 dormant |
-| [llms-consume-excessive-tokens-before-processing-prompts-2026-07-14](https://github.com/sathiya-22/llms-consume-excessive-tokens-before-processing-prompts-2026-07-14) | 2026-07-14 | 0 | 1 | 1 | 2026-07-22 | 💤 dormant |
+| [llms-consume-excessive-tokens-before-processing-prompts-2026-07-14](https://github.com/sathiya-22/llms-consume-excessive-tokens-before-processing-prompts-2026-07-14) | 2026-07-14 | 0 | 1 | 1 | 2026-12-09 | 💤 dormant |
 | [llms-process-excessive-tokens-before-prompt-2026-07-14](https://github.com/sathiya-22/llms-process-excessive-tokens-before-prompt-2026-07-14) | 2026-07-14 | 0 | 1 | 1 | 2026-07-23 | 💤 dormant |
 | [challenges-in-agent-memory-persistence-and-state-management-2026-07-14](https://github.com/sathiya-22/challenges-in-agent-memory-persistence-and-state-management-2026-07-14) | 2026-07-14 | 0 | 1 | 1 | 2026-07-24 | 💤 dormant |
 | [high-cost-and-slow-performance-of-ai-agents-2026-07-15](https://github.com/sathiya-22/high-cost-and-slow-performance-of-ai-agents-2026-07-15) | 2026-07-15 | 0 | 1 | 1 | 2026-07-25 | 💤 dormant |
@@ -54,7 +54,7 @@ Auto-generated daily — 129 repos, 47 Gemini maturation passes, 16 Groq advance
 | [frustration-with-ai-agent-development-complexity-2026-08-15](https://github.com/sathiya-22/frustration-with-ai-agent-development-complexity-2026-08-15) | 2026-08-15 | 0 | 1 | 0 | 2026-12-07 | 💤 dormant |
 | [lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16](https://github.com/sathiya-22/lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16) | 2026-08-16 | 0 | 1 | 0 | 2026-12-08 | 💤 dormant |
 | [challenges-with-agent-memory-storage-configuration-2026-08-17](https://github.com/sathiya-22/challenges-with-agent-memory-storage-configuration-2026-08-17) | 2026-08-17 | 0 | 1 | 0 | 2026-12-09 | 💤 dormant |
-| [ensuring-safety-and-security-of-ai-agents-2026-08-18](https://github.com/sathiya-22/ensuring-safety-and-security-of-ai-agents-2026-08-18) | 2026-08-18 | 0 | 0 | 0 | — | 💤 dormant |
+| [ensuring-safety-and-security-of-ai-agents-2026-08-18](https://github.com/sathiya-22/ensuring-safety-and-security-of-ai-agents-2026-08-18) | 2026-08-18 | 0 | 1 | 0 | 2026-12-10 | 💤 dormant |
 | [trusted-rpc-dependency-path-issues-2026-08-19](https://github.com/sathiya-22/trusted-rpc-dependency-path-issues-2026-08-19) | 2026-08-19 | 0 | 0 | 0 | — | 💤 dormant |
 | [automated-detection-of-agent-walking-dead-states-2026-08-20](https://github.com/sathiya-22/automated-detection-of-agent-walking-dead-states-2026-08-20) | 2026-08-20 | 0 | 0 | 0 | — | 💤 dormant |
 | [agentic-system-sandboxing-for-security-2026-08-21](https://github.com/sathiya-22/agentic-system-sandboxing-for-security-2026-08-21) | 2026-08-21 | 0 | 0 | 0 | — | 💤 dormant |
@@ -135,3 +135,4 @@ Auto-generated daily — 129 repos, 47 Gemini maturation passes, 16 Groq advance
 | [agent-memory-architecture-flaws-2026-12-07](https://github.com/sathiya-22/agent-memory-architecture-flaws-2026-12-07) | 2026-12-07 | 0 | 0 | 0 | — | 🟢 active |
 | [openai-batch-api-incompatibility-with-runnables-2026-12-08](https://github.com/sathiya-22/openai-batch-api-incompatibility-with-runnables-2026-12-08) | 2026-12-08 | 0 | 0 | 0 | — | 🟢 active |
 | [openrouter-litellm-proxy-api-compatibility-challenges-2026-12-09](https://github.com/sathiya-22/openrouter-litellm-proxy-api-compatibility-challenges-2026-12-09) | 2026-12-09 | 0 | 0 | 0 | — | 🟢 active |
+| [agent-self-sanitization-and-kernel-gate-gaps-2026-12-10](https://github.com/sathiya-22/agent-self-sanitization-and-kernel-gate-gaps-2026-12-10) | 2026-12-10 | 0 | 0 | 0 | — | 🟢 active |
