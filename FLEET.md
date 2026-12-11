@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 130 repos, 48 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-10.
+Auto-generated daily — 131 repos, 49 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-11.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -55,7 +55,7 @@ Auto-generated daily — 130 repos, 48 Gemini maturation passes, 16 Groq advance
 | [lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16](https://github.com/sathiya-22/lack-of-robust-multi-agent-coordination-and-a2a-support-2026-08-16) | 2026-08-16 | 0 | 1 | 0 | 2026-12-08 | 💤 dormant |
 | [challenges-with-agent-memory-storage-configuration-2026-08-17](https://github.com/sathiya-22/challenges-with-agent-memory-storage-configuration-2026-08-17) | 2026-08-17 | 0 | 1 | 0 | 2026-12-09 | 💤 dormant |
 | [ensuring-safety-and-security-of-ai-agents-2026-08-18](https://github.com/sathiya-22/ensuring-safety-and-security-of-ai-agents-2026-08-18) | 2026-08-18 | 0 | 1 | 0 | 2026-12-10 | 💤 dormant |
-| [trusted-rpc-dependency-path-issues-2026-08-19](https://github.com/sathiya-22/trusted-rpc-dependency-path-issues-2026-08-19) | 2026-08-19 | 0 | 0 | 0 | — | 💤 dormant |
+| [trusted-rpc-dependency-path-issues-2026-08-19](https://github.com/sathiya-22/trusted-rpc-dependency-path-issues-2026-08-19) | 2026-08-19 | 0 | 1 | 0 | 2026-12-11 | 💤 dormant |
 | [automated-detection-of-agent-walking-dead-states-2026-08-20](https://github.com/sathiya-22/automated-detection-of-agent-walking-dead-states-2026-08-20) | 2026-08-20 | 0 | 0 | 0 | — | 💤 dormant |
 | [agentic-system-sandboxing-for-security-2026-08-21](https://github.com/sathiya-22/agentic-system-sandboxing-for-security-2026-08-21) | 2026-08-21 | 0 | 0 | 0 | — | 💤 dormant |
 | [persistent-reproducible-agent-execution-environments-2026-08-22](https://github.com/sathiya-22/persistent-reproducible-agent-execution-environments-2026-08-22) | 2026-08-22 | 0 | 0 | 0 | — | 💤 dormant |
@@ -136,3 +136,4 @@ Auto-generated daily — 130 repos, 48 Gemini maturation passes, 16 Groq advance
 | [openai-batch-api-incompatibility-with-runnables-2026-12-08](https://github.com/sathiya-22/openai-batch-api-incompatibility-with-runnables-2026-12-08) | 2026-12-08 | 0 | 0 | 0 | — | 🟢 active |
 | [openrouter-litellm-proxy-api-compatibility-challenges-2026-12-09](https://github.com/sathiya-22/openrouter-litellm-proxy-api-compatibility-challenges-2026-12-09) | 2026-12-09 | 0 | 0 | 0 | — | 🟢 active |
 | [agent-self-sanitization-and-kernel-gate-gaps-2026-12-10](https://github.com/sathiya-22/agent-self-sanitization-and-kernel-gate-gaps-2026-12-10) | 2026-12-10 | 0 | 0 | 0 | — | 🟢 active |
+| [tool-schema-generation-issues-2026-12-11](https://github.com/sathiya-22/tool-schema-generation-issues-2026-12-11) | 2026-12-11 | 0 | 0 | 0 | — | 🟢 active |
