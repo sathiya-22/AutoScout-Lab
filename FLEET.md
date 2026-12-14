@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 133 repos, 51 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-13.
+Auto-generated daily — 134 repos, 52 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-14.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -58,7 +58,7 @@ Auto-generated daily — 133 repos, 51 Gemini maturation passes, 16 Groq advance
 | [trusted-rpc-dependency-path-issues-2026-08-19](https://github.com/sathiya-22/trusted-rpc-dependency-path-issues-2026-08-19) | 2026-08-19 | 0 | 1 | 0 | 2026-12-11 | 💤 dormant |
 | [automated-detection-of-agent-walking-dead-states-2026-08-20](https://github.com/sathiya-22/automated-detection-of-agent-walking-dead-states-2026-08-20) | 2026-08-20 | 0 | 1 | 0 | 2026-12-12 | 💤 dormant |
 | [agentic-system-sandboxing-for-security-2026-08-21](https://github.com/sathiya-22/agentic-system-sandboxing-for-security-2026-08-21) | 2026-08-21 | 0 | 1 | 0 | 2026-12-13 | 💤 dormant |
-| [persistent-reproducible-agent-execution-environments-2026-08-22](https://github.com/sathiya-22/persistent-reproducible-agent-execution-environments-2026-08-22) | 2026-08-22 | 0 | 0 | 0 | — | 💤 dormant |
+| [persistent-reproducible-agent-execution-environments-2026-08-22](https://github.com/sathiya-22/persistent-reproducible-agent-execution-environments-2026-08-22) | 2026-08-22 | 0 | 1 | 0 | 2026-12-14 | 💤 dormant |
 | [inconsistent-state-persistence-and-streaming-in-agentic-systems-2026-08-23](https://github.com/sathiya-22/inconsistent-state-persistence-and-streaming-in-agentic-systems-2026-08-23) | 2026-08-23 | 0 | 0 | 0 | — | 💤 dormant |
 | [server-initialization-and-shutdown-reliability-2026-08-24](https://github.com/sathiya-22/server-initialization-and-shutdown-reliability-2026-08-24) | 2026-08-24 | 0 | 0 | 0 | — | 💤 dormant |
 | [unreliable-server-initialization-and-shutdown-2026-08-25](https://github.com/sathiya-22/unreliable-server-initialization-and-shutdown-2026-08-25) | 2026-08-25 | 0 | 0 | 0 | — | 💤 dormant |
@@ -139,3 +139,4 @@ Auto-generated daily — 133 repos, 51 Gemini maturation passes, 16 Groq advance
 | [tool-schema-generation-issues-2026-12-11](https://github.com/sathiya-22/tool-schema-generation-issues-2026-12-11) | 2026-12-11 | 0 | 0 | 0 | — | 🟢 active |
 | [tool-schema-generation-from-docstrings-2026-12-12](https://github.com/sathiya-22/tool-schema-generation-from-docstrings-2026-12-12) | 2026-12-12 | 0 | 0 | 0 | — | 🟢 active |
 | [agent-framework-python-version-support-2026-12-13](https://github.com/sathiya-22/agent-framework-python-version-support-2026-12-13) | 2026-12-13 | 0 | 0 | 0 | — | 🟢 active |
+| [agent-usability-and-tooling-quality-2026-12-14](https://github.com/sathiya-22/agent-usability-and-tooling-quality-2026-12-14) | 2026-12-14 | 0 | 0 | 0 | — | 🟢 active |
