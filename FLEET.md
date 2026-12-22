@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 138 repos, 58 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-21.
+Auto-generated daily — 139 repos, 59 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-22.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -65,7 +65,7 @@ Auto-generated daily — 138 repos, 58 Gemini maturation passes, 16 Groq advance
 | [agent-memory-and-context-management-challenges-2026-08-26](https://github.com/sathiya-22/agent-memory-and-context-management-challenges-2026-08-26) | 2026-08-26 | 0 | 1 | 0 | 2026-12-19 | 💤 dormant |
 | [inconsistent-mcp-server-transport-errors-2026-08-27](https://github.com/sathiya-22/inconsistent-mcp-server-transport-errors-2026-08-27) | 2026-08-27 | 0 | 1 | 0 | 2026-12-20 | 💤 dormant |
 | [evaluating-agentic-ai-on-complex-workflows-2026-08-28](https://github.com/sathiya-22/evaluating-agentic-ai-on-complex-workflows-2026-08-28) | 2026-08-28 | 0 | 1 | 0 | 2026-12-21 | 💤 dormant |
-| [tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29](https://github.com/sathiya-22/tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29) | 2026-08-29 | 0 | 0 | 0 | — | 💤 dormant |
+| [tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29](https://github.com/sathiya-22/tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29) | 2026-08-29 | 0 | 1 | 0 | 2026-12-22 | 💤 dormant |
 | [filesystem-server-access-and-functionality-issues-2026-08-30](https://github.com/sathiya-22/filesystem-server-access-and-functionality-issues-2026-08-30) | 2026-08-30 | 0 | 0 | 0 | — | 💤 dormant |
 | [agent-memory-as-a-file-format-2026-09-01](https://github.com/sathiya-22/agent-memory-as-a-file-format-2026-09-01) | 2026-09-01 | 0 | 0 | 0 | — | 💤 dormant |
 | [agentic-system-compatibility-and-interoperability-2026-09-02](https://github.com/sathiya-22/agentic-system-compatibility-and-interoperability-2026-09-02) | 2026-09-02 | 0 | 0 | 0 | — | 💤 dormant |
@@ -144,3 +144,4 @@ Auto-generated daily — 138 repos, 58 Gemini maturation passes, 16 Groq advance
 | [agent-output-parser-fails-pydantic-validation-2026-12-17](https://github.com/sathiya-22/agent-output-parser-fails-pydantic-validation-2026-12-17) | 2026-12-17 | 0 | 0 | 0 | — | 🟢 active |
 | [run-cancellation-causes-unpersisted-state-loss-2026-12-18](https://github.com/sathiya-22/run-cancellation-causes-unpersisted-state-loss-2026-12-18) | 2026-12-18 | 0 | 0 | 0 | — | 🟢 active |
 | [unreliable-model-and-proxy-provider-compatibility-2026-12-21](https://github.com/sathiya-22/unreliable-model-and-proxy-provider-compatibility-2026-12-21) | 2026-12-21 | 0 | 0 | 0 | — | 🟢 active |
+| [llm-output-parser-ignores-pydantic-types-2026-12-22](https://github.com/sathiya-22/llm-output-parser-ignores-pydantic-types-2026-12-22) | 2026-12-22 | 0 | 0 | 0 | — | 🟢 active |
