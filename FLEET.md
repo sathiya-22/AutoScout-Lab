@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 140 repos, 60 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-23.
+Auto-generated daily — 141 repos, 61 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-24.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -67,7 +67,7 @@ Auto-generated daily — 140 repos, 60 Gemini maturation passes, 16 Groq advance
 | [evaluating-agentic-ai-on-complex-workflows-2026-08-28](https://github.com/sathiya-22/evaluating-agentic-ai-on-complex-workflows-2026-08-28) | 2026-08-28 | 0 | 1 | 0 | 2026-12-21 | 💤 dormant |
 | [tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29](https://github.com/sathiya-22/tool-orchestration-and-dynamic-tool-management-limitations-2026-08-29) | 2026-08-29 | 0 | 1 | 0 | 2026-12-22 | 💤 dormant |
 | [filesystem-server-access-and-functionality-issues-2026-08-30](https://github.com/sathiya-22/filesystem-server-access-and-functionality-issues-2026-08-30) | 2026-08-30 | 0 | 1 | 0 | 2026-12-23 | 💤 dormant |
-| [agent-memory-as-a-file-format-2026-09-01](https://github.com/sathiya-22/agent-memory-as-a-file-format-2026-09-01) | 2026-09-01 | 0 | 0 | 0 | — | 💤 dormant |
+| [agent-memory-as-a-file-format-2026-09-01](https://github.com/sathiya-22/agent-memory-as-a-file-format-2026-09-01) | 2026-09-01 | 0 | 1 | 0 | 2026-12-24 | 💤 dormant |
 | [agentic-system-compatibility-and-interoperability-2026-09-02](https://github.com/sathiya-22/agentic-system-compatibility-and-interoperability-2026-09-02) | 2026-09-02 | 0 | 0 | 0 | — | 💤 dormant |
 | [lack-of-standardized-rl-environments-for-llms-2026-09-03](https://github.com/sathiya-22/lack-of-standardized-rl-environments-for-llms-2026-09-03) | 2026-09-03 | 0 | 0 | 0 | — | 💤 dormant |
 | [observability-and-debugging-in-agent-workflows-2026-09-04](https://github.com/sathiya-22/observability-and-debugging-in-agent-workflows-2026-09-04) | 2026-09-04 | 0 | 0 | 0 | — | 💤 dormant |
@@ -146,3 +146,4 @@ Auto-generated daily — 140 repos, 60 Gemini maturation passes, 16 Groq advance
 | [unreliable-model-and-proxy-provider-compatibility-2026-12-21](https://github.com/sathiya-22/unreliable-model-and-proxy-provider-compatibility-2026-12-21) | 2026-12-21 | 0 | 0 | 0 | — | 🟢 active |
 | [llm-output-parser-ignores-pydantic-types-2026-12-22](https://github.com/sathiya-22/llm-output-parser-ignores-pydantic-types-2026-12-22) | 2026-12-22 | 0 | 0 | 0 | — | 🟢 active |
 | [pydantic-datatype-validation-failures-in-chat-models-2026-12-23](https://github.com/sathiya-22/pydantic-datatype-validation-failures-in-chat-models-2026-12-23) | 2026-12-23 | 0 | 0 | 0 | — | 🟢 active |
+| [limited-language-support-for-agent-frameworks-2026-12-24](https://github.com/sathiya-22/limited-language-support-for-agent-frameworks-2026-12-24) | 2026-12-24 | 0 | 0 | 0 | — | 🟢 active |
