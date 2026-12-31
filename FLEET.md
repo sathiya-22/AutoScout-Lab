@@ -1,6 +1,6 @@
 # AutoScout Fleet
 
-Auto-generated daily — 146 repos, 67 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-30.
+Auto-generated daily — 147 repos, 68 Gemini maturation passes, 16 Groq advancement passes. Last updated 2026-12-31.
 
 🟢 active = starred or <30 days old, rotates freely · 💤 dormant = revisited monthly
 
@@ -74,7 +74,7 @@ Auto-generated daily — 146 repos, 67 Gemini maturation passes, 16 Groq advance
 | [reliability-issues-with-mcp-server-initialization-2026-09-05](https://github.com/sathiya-22/reliability-issues-with-mcp-server-initialization-2026-09-05) | 2026-09-05 | 0 | 1 | 0 | 2026-12-28 | 💤 dormant |
 | [agent-memory-for-ai-coding-agents-2026-09-06](https://github.com/sathiya-22/agent-memory-for-ai-coding-agents-2026-09-06) | 2026-09-06 | 0 | 1 | 0 | 2026-12-29 | 💤 dormant |
 | [agent-memory-storage-path-ignored-2026-09-07](https://github.com/sathiya-22/agent-memory-storage-path-ignored-2026-09-07) | 2026-09-07 | 0 | 1 | 0 | 2026-12-30 | 💤 dormant |
-| [agent-server-initialization-and-startup-issues-2026-09-08](https://github.com/sathiya-22/agent-server-initialization-and-startup-issues-2026-09-08) | 2026-09-08 | 0 | 0 | 0 | — | 💤 dormant |
+| [agent-server-initialization-and-startup-issues-2026-09-08](https://github.com/sathiya-22/agent-server-initialization-and-startup-issues-2026-09-08) | 2026-09-08 | 0 | 1 | 0 | 2026-12-31 | 💤 dormant |
 | [environment-variable-configuration-for-agent-memory-2026-09-09](https://github.com/sathiya-22/environment-variable-configuration-for-agent-memory-2026-09-09) | 2026-09-09 | 0 | 0 | 0 | — | 💤 dormant |
 | [agent-memory-storage-configuration-issues-2026-09-11](https://github.com/sathiya-22/agent-memory-storage-configuration-issues-2026-09-11) | 2026-09-11 | 0 | 0 | 0 | — | 💤 dormant |
 | [postgresql-checkpoint-ssl-errors-2026-09-12](https://github.com/sathiya-22/postgresql-checkpoint-ssl-errors-2026-09-12) | 2026-09-12 | 0 | 0 | 0 | — | 💤 dormant |
@@ -152,3 +152,4 @@ Auto-generated daily — 146 repos, 67 Gemini maturation passes, 16 Groq advance
 | [postgres-checkpoint-ssl-and-connection-failures-2026-12-27](https://github.com/sathiya-22/postgres-checkpoint-ssl-and-connection-failures-2026-12-27) | 2026-12-27 | 0 | 0 | 0 | — | 🟢 active |
 | [inconsistent-llm-output-parsing-2026-12-28](https://github.com/sathiya-22/inconsistent-llm-output-parsing-2026-12-28) | 2026-12-28 | 0 | 0 | 0 | — | 🟢 active |
 | [pydantic-model-output-parsing-failures-2026-12-30](https://github.com/sathiya-22/pydantic-model-output-parsing-failures-2026-12-30) | 2026-12-30 | 0 | 0 | 0 | — | 🟢 active |
+| [non-python-agent-framework-implementations-2026-12-31](https://github.com/sathiya-22/non-python-agent-framework-implementations-2026-12-31) | 2026-12-31 | 0 | 0 | 0 | — | 🟢 active |
